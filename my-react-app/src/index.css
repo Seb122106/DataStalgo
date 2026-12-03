@@ -1,7 +1,7 @@
 :root {
-  --trs-bronze: #b09162;
-  --trs-gold: #f4cc46;
-  --trs-ink: #1e2a36;
+  --bronze: #b09162;
+  --gold: #f4cc46;
+  --ink: #1e2a36;
 }
 
 html,
@@ -9,7 +9,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
-  color: var(--trs-ink);
+  color: var(--ink);
   background-color: #ffffff;
 }
 
