@@ -48,7 +48,7 @@ function VisitScreen() {
                   thairoyalespaangeles@gmail.com
                 </a>
                 <a
-                  href="https://www.facebook.com/search/top?q=Thai%20Royale%20Spa%20Angeles"
+                  href="https://www.facebook.com/profile.php?id=61562661166938"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="visit-social-link"
